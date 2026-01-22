@@ -1,0 +1,32 @@
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+    
+    /* breakpoint */
+    --break-point-sm: 576px;
+    --break-point-md: 768px;
+    --break-point-lg: 992px;
+    --break-point-xl: 1200px;
+
+    /* font */
+    --font-poppins: 'Poppins', sans-serif;
+    --font-roboto: 'Roboto', sans-serif;
+    
+    /* color */
+    --color-primary: #fd3c4a;
+}
+
+@layer utilities {
+    .container {
+        margin-inline: auto;
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }
+}
+
+body {
+    font-family: var(--font-poppins);
+}

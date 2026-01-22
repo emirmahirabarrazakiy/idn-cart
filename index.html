@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- font awasome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="src/style.css" />
+    <title>IDN Shop</title>
+  </head>
+  <body class="">
+
+    <!-- header -->
+     <header class="shadow-sm py-4 bg-white">
+        <div class="container flex items-center justify-between">
+          <!-- logo -->
+           <a href="index.html">
+            <img src="public/images/logo.svg" alt="">
+           </a>
+
+           <!-- search bar -->
+            <div class="w-full flex max-w-xl relative ">
+              <span class="absolute left-4 top-3 text-lg text-gray-400">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <input type="text" class="w-full border border-primary border-r-0 pl-12 py-3 pr-3 rounded-l-md focus:outline-none " placeholder="Search product">
+              <button class="bg-primary border border-primary text-white rounded-r-md px-8 hover:bg-white hover:text-primary transition">Search</button>
+            </div>
+           
+            <!-- icons -->
+            <div class="flex space-x-4">
+               <a href="" class="text-gray-700 text-center hover:text-primary transition relative">
+                   <div class="text-2xl">
+                     <i class="fa-solid fa-heart"></i>
+                 </div>
+                 <div class="text-xs leading-3">Wishlist</div>
+                 <span class="absolute bg-primary rounded-full w-5 h-5 top-0 right-0 text-white text-xs leading-4">8</span>
+
+               </a>
+
+               <a href="" class="text-gray-700 text-center hover:text-primary transition relative">
+                   <div class="text-2xl">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                 </div>
+                 <div class="text-xs leading-3">Cart</div>
+                 <span class="absolute bg-primary rounded-full w-5 h-5 top-0 right-0 text-white text-xs leading-4">8</span>
+
+               </a>
+
+               <a href="" class="text-gray-700 text-center hover:text-primary transition relative">
+                   <div class="text-2xl">
+                     <i class="fa-regular fa-user"></i>
+                 </div>
+                 <div class="text-xs leading-3">Account</div>
+               </a>
+            </div>
+            
+        </div>
+     </header>
+     <!-- header end -->
+
+     <!-- nav bar -->
+      <nav class="bg-gray-800">
+        <div class="container flex">
+          
+            <!-- all categories -->
+             <div class="bg-primary text-white px-8 py-4 cursor-pointer relative group">
+               <span class="text-white mr-2"><i class="fa-solid fa-bars"></i></span>
+               <span class="capitalize ">All Categories</span>
+
+                <!-- dropdown -->
+                  <div class="bg-white py-3 absolute w-full top-full left-0 shadow divide-y divide-gray-200 opacity-0 group-hover:opacity-100 transition duration-200">
+
+                    <!-- single category -->
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/bed-2.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">BedRoom</span>
+                        </a>
+
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/sofa.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">Sofa</span>
+                        </a>
+
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/office.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">Office</span>
+                        </a>
+
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/outdoor-cafe.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">OutDoor</span>
+                        </a>
+
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/phone.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">SmarthPhone</span>
+                        </a>
+
+                        <a href="" class="flex items-center px-6 py-3 hover:bg-gray-100 transition">
+                          <img class="w-5 h-5 object-contain" src="public/images/icons/restaurant.svg" alt="">
+                          <span class="text-gray-600 text-sm ml-2">Dining</span>
+                        </a>
+                    <!-- single category end -->
+
+                  </div>
+
+                <!-- dropdown end -->
+
+             </div>
+            <!-- all categories end -->
+
+            <!-- nav links -->
+             <div class="flex justify-between flex-grow  pl-12">
+               <div class="pl-12 flex items-center space-x-6">
+                   <a href="" class="text-gray-300 hover:text-white transition">Home</a>
+                   <a href="" class="text-gray-300 hover:text-white transition">Shop</a>
+                   <a href="" class="text-gray-300 hover:text-white transition">Pages</a>
+                   <a href="" class="text-gray-300 hover:text-white transition">Blog</a>
+                   <a href="" class="text-gray-300 hover:text-white transition">Contact</a>
+               </div>
+
+               <div class="space-x-6 flex items-center">
+                   <a href="" class="text-gray-300 hover:text-white transition">Register</a>
+                  <a href="" class="text-gray-300 hover:text-white transition">Login</a>
+               </div>
+             </div>
+            <!-- nav links end -->
+
+        </div>
+      </nav>
+     <!-- nav bar end -->
+  </body>
+</html>
