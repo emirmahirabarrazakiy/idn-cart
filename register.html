@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/all.css"/>
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-thin.css"/>
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-solid.css"/>
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-regular.css"/>
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v7.0.1/css/sharp-light.css"/>
+
+    <link rel="stylesheet" href="src/style.css" />
+    <title>IDN Shop</title>
+  </head>
+  <body class="">
+    <!-- header -->
+    <header class="shadow-sm py-4 bg-white">
+      <div class="container flex items-center justify-between">
+        <!-- logo -->
+        <a href="index.html">
+          <img src="public/images/logo.svg" alt="" />
+        </a>
+
+        <!-- search bar -->
+        <div class="w-full flex max-w-xl relative">
+          <span class="absolute left-4 top-3 text-lg text-gray-400">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+          <input
+            type="text"
+            class="w-full border border-primary border-r-0 pl-12 py-3 pr-3 rounded-l-md focus:outline-none"
+            placeholder="Search product"
+          />
+          <button
+            class="bg-primary border border-primary text-white rounded-r-md px-8 hover:bg-white hover:text-primary transition"
+          >
+            Search
+          </button>
+        </div>
+
+        <!-- icons -->
+        <div class="flex space-x-4">
+          <a
+            href=""
+            class="text-gray-700 text-center hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="text-xs leading-3">Wishlist</div>
+            <span
+              class="absolute bg-primary rounded-full w-5 h-5 top-0 right-0 text-white text-xs leading-4"
+              >8</span
+            >
+          </a>
+
+          <a
+            href=""
+            class="text-gray-700 text-center hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div class="text-xs leading-3">Cart</div>
+            <span
+              class="absolute bg-primary rounded-full w-5 h-5 top-0 right-0 text-white text-xs leading-4"
+              >8</span
+            >
+          </a>
+
+          <a
+            href=""
+            class="text-gray-700 text-center hover:text-primary transition relative"
+          >
+            <div class="text-2xl">
+              <i class="fa-regular fa-user"></i>
+            </div>
+            <div class="text-xs leading-3">Account</div>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- header end -->
+
+    <!-- nav bar -->
+    <nav class="bg-gray-800">
+      <div class="container flex">
+        <!-- all categories -->
+        <div
+          class="bg-primary text-white px-8 py-4 cursor-pointer relative group"
+        >
+          <span class="text-white mr-2"><i class="fa-solid fa-bars"></i></span>
+          <span class="capitalize">All Categories</span>
+
+          <!-- dropdown -->
+          <div
+            class="bg-white py-3 absolute w-full top-full left-0 shadow divide-y divide-gray-200 opacity-0 group-hover:opacity-100 transition duration-200 invisible group-hover:visible"
+          >
+            <!-- single category -->
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/bed-2.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">BedRoom</span>
+            </a>
+
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/sofa.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">Sofa</span>
+            </a>
+
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/office.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">Office</span>
+            </a>
+
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/outdoor-cafe.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">OutDoor</span>
+            </a>
+
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/phone.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">SmarthPhone</span>
+            </a>
+
+            <a
+              href=""
+              class="flex items-center px-6 py-3 hover:bg-gray-100 transition"
+            >
+              <img
+                class="w-5 h-5 object-contain"
+                src="public/images/icons/restaurant.svg"
+                alt=""
+              />
+              <span class="text-gray-600 text-sm ml-2">Dining</span>
+            </a>
+            <!-- single category end -->
+          </div>
+
+          <!-- dropdown end -->
+        </div>
+        <!-- all categories end -->
+
+        <!-- nav links -->
+        <div class="flex justify-between grow pl-12">
+          <div class="pl-12 flex items-center space-x-6">
+            <a
+              href="index.html"
+              class="text-gray-300 hover:text-white transition"
+              >Home</a
+            >
+            <a
+              href="shop.html"
+              class="text-gray-300 hover:text-white transition"
+              >Shop</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-300 hover:text-white transition"
+              >About</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-300 hover:text-white transition"
+              >Contact</a
+            >
+          </div>
+
+          <div class="space-x-6 flex items-center">
+            <a href="" class="text-gray-300 hover:text-white transition"
+              >Register</a
+            >
+            <a href="" class="text-gray-300 hover:text-white transition"
+              >Login</a
+            >
+          </div>
+        </div>
+        <!-- nav links end -->
+      </div>
+    </nav>
+    <!-- nav bar end -->
+
+   <!-- login form -->
+    <div class="container py-16">
+        <div class="shadow-sm max-w-lg mx-auto px-6 py-7 rounded overflow-hidden">
+            <h2 class="uppercase font-semibold text-2xl">create an account</h2>
+            <p class="text-gray-600 text-sm mb-6">Register if you are new customer</p>
+            <form class="space-y-4" action="">
+                <div>
+                    <label class="text-gray-600 block mb-3" for="name2">
+                        Full name <span class="text-primary">*</span>
+                    </label>
+                    <input class="input-box" id="name2" type="text" placeholder="jane doe">
+                </div>
+
+                <div>
+                    <label class="text-gray-600 block mb-3" for="email">
+                        Email address <span class="text-primary">*</span>
+                    </label>
+                    <input class="input-box" id="email" type="email" placeholder="example@gmail.com">
+                </div>
+
+                <div>
+                    <label class="text-gray-600 block mb-3" for="password">
+                        password <span class="text-primary">*</span>
+                    </label>
+                    <input class="input-box" id="password" type="password" placeholder="retype password">
+                </div>
+
+                <div>
+                    <label class="text-gray-600 block mb-3" for="password">
+                        Comfirm password <span class="text-primary">*</span>
+                    </label>
+                    <input class="input-box" id="password" type="password" placeholder="enter password">
+                </div>
+
+                <div class="flex items-center justify-between mt-10">
+                    <div>
+                        <input id="remember" type="checkbox" class="rounded-sm mr-2 text-primary focus:ring-0">
+                        <label for="remember" class="text-gray-600">I have read and agree to </label>
+                    </div>
+                    <a href="" class="text-primary">terms & conditions</a>
+                </div>
+
+                <a href="index.html" class="bg-primary block py-2 text-center text-white uppercase font-medium rounded border border-primary hover:bg-transparent hover:text-primary transition">Register</a>
+
+                <!-- login with -->
+                <div class="mt-6 flex justify-center relative">
+                    <p class="uppercase text-gray-600 z-10 bg-white px-3">or login with</p>
+                    <div class="absolute left-0 top-3 w-full border-b-2 border-gray-200"></div>
+                </div>
+                <div class="mt-4 flex gap-4">
+                    <a href="" class="bg-blue-600 text-white w-1/2 py-2 text-center rounded hover:bg-blue-500 transition">
+                        <i class="mr-2 fa-brands fa-facebook"></i> Facebook
+                    </a>
+                    <a href="" class="bg-gray-900 text-white w-1/2 py-2 text-center rounded hover:bg-gray-800 transition">
+                        <i class="mr-2 fa-brands fa-github"></i> Github
+                    </a>
+                </div>
+                <!-- login with end -->
+
+                <p class="mt-5 text-gray-400 text-center">
+                    Already have an account? 
+                    <a href="index.html" class="text-primary">Login now</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    <!-- login form end -->
+
+    <!-- footer -->
+    <footer class="pt-16 pb-12 bg-white border-t border-gray-100">
+        <div class="container grid grid-cols-3 gap-8">
+        <!-- footer content -->
+            <div class="h-20 col-span-1 space-y-6">
+            <img class="w-30" src="public/images/logo.svg" alt="">
+            <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, eveniet.</p>
+            <div class="flex space-x-4 text-gray-400">
+                <a href="" class="hover:text-gray-500"><i class="fa-brands fa-facebook"></i></a>
+                <a href="" class="hover:text-gray-500"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="" class="hover:text-gray-500"><i class="fa-brands fa-instagram"></i></a>
+                <a href="" class="hover:text-gray-500"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            </div>
+            <!-- footer content end -->
+
+            <!-- footer link -->
+            <div class="col-span-2 grid grid-cols-2">
+                <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold uppercase text-gray-400 tracking-wider">Solutions</h3>
+                    <div class="text-base text-gray-400 mt-4 space-y-4">
+                    <a class="hover:text-gray-500 block" href="">Marketing</a>
+                    <a class="hover:text-gray-500 block" href="">Analystic</a>
+                    <a class="hover:text-gray-500 block" href="">Commerce</a>
+                    <a class="hover:text-gray-500 block" href="">Insight</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold uppercase text-gray-400 tracking-wider">Support</h3>
+                    <div class="text-base text-gray-400 mt-4 space-y-4">
+                    <a class="hover:text-gray-500 block" href="">Documentation</a>
+                    <a class="hover:text-gray-500 block" href="">Guides</a>
+                    <a class="hover:text-gray-500 block" href="">Pricing</a>
+                    <a class="hover:text-gray-500 block" href="">API Status</a>
+                    </div>
+                </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold uppercase text-gray-400 tracking-wider">Company</h3>
+                    <div class="text-base text-gray-400 mt-4 space-y-4">
+                    <a class="hover:text-gray-500 block" href="">About</a>
+                    <a class="hover:text-gray-500 block" href="">Blog</a>
+                    <a class="hover:text-gray-500 block" href="">Jobs</a>
+                    <a class="hover:text-gray-500 block" href="">Press</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold uppercase text-gray-400 tracking-wider">Legal</h3>
+                    <div class="text-base text-gray-400 mt-4 space-y-4">
+                    <a class="hover:text-gray-500 block" href="">Claim</a>
+                    <a class="hover:text-gray-500 block" href="">Privacy</a>
+                    <a class="hover:text-gray-500 block" href="">Policy</a>
+                    <a class="hover:text-gray-500 block" href="">Terms</a>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- footer link end -->
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- copyright -->
+    <div class="bg-gray-800 py-4">
+        <div class="container flex justify-between items-center">
+        <p class="text-white">copyright &copy; 2026 All Rights Reserved | IDN CART</p>
+        <img class="h-5" src="public/images/methods.png" alt="">
+        </div>
+    </div>
+    <!-- copyright end -->
+  </body>
+</html>
